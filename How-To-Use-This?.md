@@ -8,4 +8,4 @@ Note :- Remove all the special characters from the URL,if any. Sometimes there a
 
 3.) After entering the url, press 'ENTER' and sit back while it Downloads the Subs.
 
-4.) Check this folder and you'll see your "SRT" ~~"vtt"~~ Subtitles.
+4.) Check this folder and you'll see your "SRT" Subtitles.
